@@ -1,0 +1,14 @@
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/bin/Debug/net9.0/activity_lb5
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/bin/Debug/net9.0/activity_lb5.deps.json
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/bin/Debug/net9.0/activity_lb5.runtimeconfig.json
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/bin/Debug/net9.0/activity_lb5.dll
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/bin/Debug/net9.0/activity_lb5.pdb
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/activity_lb5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/activity_lb5.AssemblyInfoInputs.cache
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/activity_lb5.AssemblyInfo.cs
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/activity_lb5.csproj.CoreCompileInputs.cache
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/activity_lb5.dll
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/refint/activity_lb5.dll
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/activity_lb5.pdb
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/activity_lb5.genruntimeconfig.cache
+/Users/nazar/DUIKT/MPZ/activity_lb5/activity_lb5/obj/Debug/net9.0/ref/activity_lb5.dll
